@@ -10,3 +10,7 @@ In the open-source world, I own an ecosystem of projects for creating type-safe 
 ### How to reach me
 
 Feel free to drop me a line via [LinkedIn](https://www.linkedin.com/in/piotrkrzeminski/).
+
+<!-- u8views:start -->
+[![krzema12 profile views](https://u8views.com/api/v1/github/profiles/3110813/views/day-week-month-total-count.svg)](https://u8views.com/github/krzema12)
+<!-- u8views:end -->
